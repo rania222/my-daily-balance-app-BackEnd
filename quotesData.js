@@ -1,0 +1,22 @@
+module.exports = [
+  { text: "Bloom at your own pace, darling.", emoji: "🌸" },
+  { text: "You deserve the love you keep giving others.", emoji: "💗" },
+  { text: "Soft hearts make strong women.", emoji: "🌷" },
+  { text: "Be gentle with yourself. You're trying your best.", emoji: "🤍" },
+  { text: "Small steps every day lead to beautiful destinations.", emoji: "🚶‍♀️✨" },
+  { text: "You glow differently when you believe in yourself.", emoji: "🌟" },
+  { text: "Your softness is your superpower.", emoji: "🩰" },
+  { text: "Take a deep breath. You’re doing beautifully.", emoji: "🌿" },
+  { text: "Let go of what no longer feels like you.", emoji: "🕊️" },
+  { text: "She blooms even after the storm.", emoji: "🌼🌧️" },
+  { text: "Healing is not linear, and that’s okay.", emoji: "💞" },
+  { text: "Your best days haven’t even happened yet.", emoji: "🌅" },
+  { text: "Stay gentle, even when the world isn’t.", emoji: "🍃" },
+  { text: "You are becoming the woman you once prayed to be.", emoji: "👑" },
+  { text: "A peaceful mind creates a glowing life.", emoji: "🧘‍♀️✨" },
+  { text: "You don’t need permission to take up space.", emoji: "🌙" },
+  { text: "Your energy introduces you before you even speak.", emoji: "💫" },
+  { text: "It's okay to slow down. Flowers still bloom.", emoji: "🌺" },
+  { text: "Be the kind of woman who inspires others.", emoji: "💐" },
+  { text: "Darling, you are magic.", emoji: "✨" }
+];
